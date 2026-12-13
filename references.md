@@ -21,7 +21,7 @@ permalink: /references/
 
 ## 2. 各縣市政府、衛生局、衛生所、公立醫院與議會
 
-- [Lyrica 利瑞卡仿單（衛署藥輸字第 024995 號，）](https://ksph.kcg.gov.tw/7/dfiles_pdf/Lyrica.pdf)——引用於：社群討論
+- [Lyrica 利瑞卡仿單（衛署藥輸字第 024995 號）](https://ksph.kcg.gov.tw/7/dfiles_pdf/Lyrica.pdf)——引用於：社群討論
 - [北榮皮膚部](https://wd.vghtpe.gov.tw/derm/Fpage.action?fid=15849&muid=17578)——引用於：抗病毒藥物與黃金 72 小時、社群討論、併發症（含帶狀皰疹後神經痛 PHN）、傳染力：會不會傳給別人？、診斷、好發部位、常見迷思、健保給付、止痛與居家照護、症狀與病程時間軸、何時要立即就醫、什麼是皮蛇（帶狀皰疹）
 - [北榮耳鼻喉部](https://wd.vghtpe.gov.tw/ent/files/%E9%9B%B7%E6%B0%8F%E7%97%87%E5%80%99%E7%BE%A4(Ramsay%20Hunt%20syndrome)——引用於：併發症（含帶狀皰疹後神經痛 PHN）、診斷、好發部位、何時要立即就醫
 - [台中榮總](https://ihealth.vghtc.gov.tw/media/1014)——引用於：抗病毒藥物與黃金 72 小時、社群討論、併發症（含帶狀皰疹後神經痛 PHN）、常見迷思、止痛與居家照護、症狀與病程時間軸、何時要立即就醫
