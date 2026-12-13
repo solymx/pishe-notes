@@ -1,0 +1,7 @@
+<div class="notice">
+  <strong>⚠️ 免責聲明：</strong>本站為衛教資料整理，<strong>不是診斷</strong>，請以醫師判斷為準。
+  若疑似皮蛇發作，請盡快就醫（發疹 72 小時內用抗病毒藥效果較好；臉部、眼睛、耳朵症狀請立即就醫）。
+</div>
+<nav class="sitenav" aria-label="網站導覽">
+  {% for item in site.data.nav %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="current"{% endif %}>{{ item.title }}</a>{% endfor %}
+</nav>

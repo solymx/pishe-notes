@@ -1,0 +1,8 @@
+{% assign items = site.data.nav %}
+{% for item in items %}{% if item.url == page.url %}
+<div class="prevnext">
+  {% assign p = forloop.index0 | minus: 1 %}{% assign n = forloop.index0 | plus: 1 %}
+  {% if p >= 0 %}<a class="prev" href="{{ items[p].url | relative_url }}">← {{ items[p].title }}</a>{% endif %}
+  {% if n < items.size %}<a class="next" href="{{ items[n].url | relative_url }}">{{ items[n].title }} →</a>{% endif %}
+</div>
+{% endif %}{% endfor %}

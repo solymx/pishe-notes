@@ -1,0 +1,18 @@
+title: 皮蛇筆記｜帶狀皰疹衛教資料整理
+description: 皮蛇（帶狀皰疹，Herpes zoster／Shingles）衛教資料整理，繁體中文（台灣用語），每個重點附來源與查閱日期。本站不是診斷，請以醫師判斷為準。
+lang: zh-Hant-TW
+url: "https://solymx.github.io"
+baseurl: "/pishe-notes"
+theme: minima
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
+header_pages:
+  - vaccine.md
+  - urgent.md
+  - community.md
+  - references.md
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

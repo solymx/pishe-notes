@@ -1,0 +1,12 @@
+---
+---
+@import "minima";
+.wrapper { max-width: 900px; }
+.notice { background:#fff4e5; border-left:4px solid #e67e22; padding:.7rem 1rem; margin:1rem 0; border-radius:4px; font-size:.95rem; }
+.alert { background:#fdecea; border-left:4px solid #c0392b; padding:.7rem 1rem; margin:1rem 0; border-radius:4px; }
+.sitenav { display:flex; flex-wrap:wrap; gap:.3rem .8rem; font-size:.85rem; margin:0 0 1.5rem; padding:.5rem 0; border-bottom:1px solid #ddd; }
+.sitenav a.current { font-weight:bold; text-decoration:none; color:#111; }
+.prevnext { display:flex; justify-content:space-between; margin-top:2rem; padding-top:1rem; border-top:1px solid #ddd; }
+.post-content table { display:block; overflow-x:auto; font-size:.9rem; }
+.post-content table th, .post-content table td { vertical-align:top; }
+.src { font-size:.85rem; color:#555; }
